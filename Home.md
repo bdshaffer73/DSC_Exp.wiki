@@ -37,3 +37,7 @@ Header files, also from that CD.
 Documentation of all the basic functions, also from that CD.
 
 Getting Started with CCS7, https://youtu.be/Ppm8tSV7krQ?list=PL3NIKJ0FKtw4-YIENLeN4PAxR6741ndAS
+
+# Demo
+
+https://youtu.be/5btwjeX1mzI
